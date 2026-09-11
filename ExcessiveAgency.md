@@ -1,4 +1,4 @@
-# LLM06 — Excessive Agency
+# 6. Excessive Agency
 
 Excessive agency happens when an LLM or AI agent is given too much power.
 
@@ -24,7 +24,7 @@ An agentic LLM risk can produce a bad action.
 
 If the model has access to sensitive systems, a prompt injection or hallucination can lead to real-world harm.
 
-## Diagram
+## Diagram: excessive agency
 
 ```mermaid
 flowchart TD
