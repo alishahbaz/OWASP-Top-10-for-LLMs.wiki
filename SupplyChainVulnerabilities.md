@@ -1,4 +1,4 @@
-# LLM03 — Supply Chain Vulnerabilities
+# 3. Supply Chain Vulnerabilities
 
 An LLM system is not just a model.
 
@@ -27,7 +27,7 @@ Models can be very large and contain billions of parameters. It is not practical
 
 That means teams may introduce unverified components into production.
 
-## Diagram
+## Diagram: LLM supply chain
 
 ```mermaid
 flowchart LR
