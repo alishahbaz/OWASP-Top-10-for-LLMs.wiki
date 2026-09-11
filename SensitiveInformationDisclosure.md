@@ -1,8 +1,8 @@
-# LLM02 — Sensitive Information Disclosure
+# 2. Sensitive Information Disclosure
 
-Sensitive information disclosure is a major risk because LLMs may be trained on or connected to sensitive data.
+Sensitive information disclosure happens when an LLM reveals confidential data.
 
-This risk rose four spots from the 2023 OWASP Top 10 for LLMs, meaning it has become a bigger problem than expected.
+This risk moved up four spots from the 2023 list, meaning it has become a bigger problem than expected.
 
 ## What can leak?
 
@@ -25,7 +25,7 @@ Another risk is **model inversion** or **extraction**.
 
 An attacker may repeatedly ask the LLM questions and record the responses. Over time, they may reconstruct parts of the model’s knowledge, training data, or intellectual property.
 
-## Diagram
+## Diagram: how sensitive data can leak
 
 ```mermaid
 flowchart LR
