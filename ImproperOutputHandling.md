@@ -1,4 +1,4 @@
-# LLM05 — Improper Output Handling
+# 5. Improper Output Handling
 
 Improper output handling happens when LLM output is used directly in another system without validation.
 
@@ -37,7 +37,7 @@ The LLM generates shell commands or code that is executed automatically.
 
 The LLM generates invalid JSON, XML, or API payloads that cause errors or unsafe behavior downstream.
 
-## Diagram
+## Diagram: LLM output handling
 
 ```mermaid
 flowchart LR
