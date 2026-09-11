@@ -1,4 +1,4 @@
-# LLM07 — System Prompt Leakage
+# 7. System Prompt Leakage
 
 System prompt leakage happens when the LLM reveals the hidden instructions, context, or sensitive information provided in its system prompt.
 
@@ -31,7 +31,7 @@ Or:
 
 If the LLM is not protected, it may reveal the prompt.
 
-## Diagram
+## Diagram: system prompt leakage
 
 ```mermaid
 sequenceDiagram
