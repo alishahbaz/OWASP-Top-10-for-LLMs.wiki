@@ -1,4 +1,4 @@
-# LLM08 — Vector and Embedding Weaknesses
+# 8. Vector and Embedding Weaknesses
 
 Vector and embedding weaknesses occur when the RAG or vector search layer is unsafe.
 
@@ -44,7 +44,7 @@ Old or corrupted documents remain in the index.
 
 The system does not know where retrieved content came from.
 
-## Diagram
+## Diagram: vector and embedding weakness
 
 ```mermaid
 flowchart LR
