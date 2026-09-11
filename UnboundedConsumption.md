@@ -1,4 +1,4 @@
-# LLM10 — Unbounded Consumption
+# 10. Unbounded Consumption
 
 Unbounded consumption happens when an LLM system is used in a way that exhausts resources or creates excessive cost.
 
@@ -22,7 +22,7 @@ Example:
 
 A malicious user runs very large prompts repeatedly and causes the organization to spend thousands of dollars in LLM API costs.
 
-## Diagram
+## Diagram: unbounded consumption
 
 ```mermaid
 flowchart LR
