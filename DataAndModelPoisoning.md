@@ -1,4 +1,4 @@
-# LLM04 — Data and Model Poisoning
+# 4. Data and Model Poisoning
 
 Data and model poisoning happens when bad information is introduced into the training data, RAG sources, fine-tuning data, or model itself.
 
@@ -42,7 +42,7 @@ A malicious party submits bad examples during fine-tuning.
 
 A compromised model may already contain malicious behavior.
 
-## Diagram
+## Diagram: poisoned data flow
 
 ```mermaid
 flowchart TD
