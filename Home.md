@@ -1,25 +1,29 @@
 # OWASP Top 10 for LLMs: Security Wiki
 
-This wiki explains the **OWASP Top 10 for Large Language Models (LLMs)** in practical, easy-to-understand terms.
+This wiki explains the **OWASP Top 10 for Large Language Models (LLMs)** in a practical, easy-to-understand way.
 
 It is based on the provided video transcript and focuses on the most common security risks teams face when deploying LLMs in production.
+
+## Why this matters
 
 LLMs can become security incidents through:
 
 - a clever prompt
 - exposed training data
 - unsafe plug-ins or tools
-- poisoned retrieval documents
+- poisoned RAG documents
 - excessive permissions
 - uncontrolled cost and resource usage
 
-## Quick picture
+OWASP is a global nonprofit that creates practical, community-built security guidance. They are known for the classic **Top 10 for Web Applications**, and they have now published an updated Top 10 for **LLMs**.
+
+## Quick architecture diagram
 
 ```mermaid
 flowchart TD
-  U[User or Attacker] --> G[AI Gateway / Firewall]
+  U[User or Attacker] --> G[AI Gateway or Firewall]
   G --> L[LLM Application]
-  L --> T[Tools / APIs / RAG / Systems]
+  L --> T[Tools / APIs / RAG / External Systems]
   T --> L
   L --> O[Output]
   O --> G
@@ -75,4 +79,4 @@ Middleware that inspects prompts, outputs, tokens, tools, and data flow. It can 
 4. Review the **defenses** and **checklist**.
 5. Apply the controls to your LLM deployment.
 
-[OWASP](https://owasp.org) is a global nonprofit that creates practical security guidance. This wiki summarizes the LLM Top 10 topics from the provided transcript.
+[OWASP](https://owasp.org) is a good starting point for more details.
