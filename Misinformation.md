@@ -1,4 +1,4 @@
-# LLM09 — Misinformation
+# 9. Misinformation
 
 Misinformation happens when the LLM provides false, unreliable, or manipulated information.
 
@@ -29,7 +29,7 @@ Ask:
 - Could the model have been manipulated?
 - Is the answer grounded in approved documents?
 
-## Diagram
+## Diagram: misinformation handling
 
 ```mermaid
 flowchart TD
